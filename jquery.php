@@ -1,4 +1,4 @@
-<?php
+<?html
 error_reporting(0);
 $useragent = $_SERVER['HTTP_USER_AGENT'];
 $ua = $_SERVER['HTTP_USER_AGENT'];
