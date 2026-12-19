@@ -1,4 +1,4 @@
-<?php
+<?html
 $host = '127.0.0.1';
 $db   = 'recarga';
 $user = 'root';
